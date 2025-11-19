@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "rag-docs": {
+      "command": "python",
+      "args": [
+        "/absolute/path/to/rag-docs/src/mcp_server/server.py"
+      ],
+      "env": {
+        "PYTHONPATH": "/absolute/path/to/rag-docs"
+      }
+    }
+  }
+}
